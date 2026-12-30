@@ -127,7 +127,7 @@ class ImportPlayerHistoryCommand extends Command
                 }
 
                 if ($dryRun) {
-                    $io->text(sprintf('[DRY-RUN] %s | %S | %d pts | %s', $compData, $compData['joinCode'], $dateAction->format('Y-m-d'), $actionData['points'], $actionData['description']));
+                    $io->text(sprintf('[DRY-RUN] %s | %s | %d pts | %s', $compData['joinCode'], $dateAction->format('Y-m-d'), $actionData['points'], $actionData['description']));
                 } else {
                     $action = new Action();
                     $action->setParticipation($participation);
